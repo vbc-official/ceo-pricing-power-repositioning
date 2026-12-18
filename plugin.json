@@ -1,0 +1,17 @@
+{
+  "name": "ceo-pricing-power-repositioning",
+  "displayName": "Tái định vị thương hiệu và nâng sức mạnh định giá (Pricing Power)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ceo-pricing-power-repositioning",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tái định vị thương hiệu và nâng sức mạnh định giá (Pricing Power) - Lộ trình nâng cấp định vị thương hiệu từ cạnh tranh giá rẻ sang định vị giá trị cao | AI Skill Chiến lược CEO",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ceo-pricing-power-repositioning cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ceo-pricing-power-repositioning"
+  ]
+}
